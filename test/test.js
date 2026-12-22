@@ -154,7 +154,7 @@ describe('PCRE(pattern[, flags])', function() {
 	describe('given "#(?\'name\'foo)bar#"', function() {
 		it('should have [ "name" ] for keys', function() {
 			var keys = [];
-			var re = PCRE("#(?'name'foo)bar#", keys);
+								var re = PCRE("#(?'name'foo)bar#", keys);
 			assert.deepEqual(keys, ['name']);
 		});
 
@@ -170,7 +170,7 @@ describe('PCRE(pattern[, flags])', function() {
 	describe('given "#(?<name>foo)bar#"', function() {
 		it('should have [ "name" ] for keys', function() {
 			var keys = [];
-			var re = PCRE("#(?'name'foo)bar#", keys);
+					var re = PCRE('#(?<name>foo)bar#', keys);
 			assert.deepEqual(keys, ['name']);
 		});
 
