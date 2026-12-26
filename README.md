@@ -1,4 +1,11 @@
-PRCE to regexp.
+# PCRE to regexp.
+
+[![npm version](https://img.shields.io/npm/v/pcre-to-regexp.svg)](https://www.npmjs.com/package/pcre-to-regexp)
+[![npm downloads](https://img.shields.io/npm/dm/pcre-to-regexp.svg)](https://www.npmjs.com/package/pcre-to-regexp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
+[![Types: TypeScript](https://img.shields.io/badge/types-TypeScript-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
+
 ==============
 ### Converts PCRE regexp strings to JavaScript RegExp instances
 
@@ -48,3 +55,7 @@ Flags may be passed in after the final delimiter in the `format` string.
 An empty array may be passsed in as the second argument, which will be
 populated with the "named capture group" names as Strings in the Array,
 once the RegExp has been returned.
+
+## License
+
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
