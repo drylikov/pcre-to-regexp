@@ -5,7 +5,7 @@
 [![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![Types: TypeScript](https://img.shields.io/badge/types-TypeScript-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
 
-==============
+
 ### Converts PCRE regexp strings to JavaScript RegExp instances
 
 Creates a JavaScript `RegExp` instance from a PCRE regexp string.
