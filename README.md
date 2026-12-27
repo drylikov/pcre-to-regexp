@@ -1,4 +1,4 @@
-# PCRE to regexp.
+# PCRE to regexp
 
 [![npm version](https://img.shields.io/npm/v/pcre-to-regexp.svg)](https://www.npmjs.com/package/pcre-to-regexp)
 [![npm downloads](https://img.shields.io/npm/dm/pcre-to-regexp.svg)](https://www.npmjs.com/package/pcre-to-regexp)
