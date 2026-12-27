@@ -17,14 +17,14 @@ describe('PCRE(pattern[, flags])', function() {
 	});
 
 	describe('given "#https?://speakerdeck.com/.*#i"', function() {
-		it('should match "..."', function() {
+		it('should match "https://speakerdeck.com/drylikov/example-talk"', function() {
 			var url =
-				'...';
+				'https://speakerdeck.com/drylikov/example-talk';
 			var re = PCRE('#https?://speakerdeck.com/.*#i');
 			assert(re.test(url));
 		});
 	});
-
+	
 	describe('given "%^https?://twitter\\.com(/\\#\\!)?/(?P<username>[a-zA-Z0-9_]{1,20})\\/status(es)?/(?P<id>\\d+)/?$%i"', function() {
 		it('should have [ , "username", , "id" ] for keys', function() {
 			var keys = [];
@@ -38,12 +38,12 @@ describe('PCRE(pattern[, flags])', function() {
 			assert.deepEqual(keys, expectedKeys);
 		});
 
-		it('should match ""', function() {
+		it('should match "https://twitter.com/drylikov/status/481604870626349056"', function() {
 			var re = PCRE(
 				'%^https?://twitter\\.com(/\\#\\!)?/(?P<username>[a-zA-Z0-9_]{1,20})\\/status(es)?/(?P<id>\\d+)/?$%i'
 			);
 			var match = re.exec(
-				''
+				'https://twitter.com/drylikov/status/481604870626349056'
 			);
 			assert(match);
 			assert.strictEqual(match[2], 'drylikov');
