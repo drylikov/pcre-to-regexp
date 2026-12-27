@@ -1,6 +1,6 @@
 # PCRE to regexp
 
-[![npm downloads](https://img.shields.io/npm/dm/pcre-to-regexp.svg)](https://www.npmjs.com/package/pcre-to-regexp)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![Types: TypeScript](https://img.shields.io/badge/types-TypeScript-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
